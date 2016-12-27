@@ -39,5 +39,10 @@ To Simulate the chat, run this URL on 5 multiple tabs, and start server with ids
 Now send Message to any of these Ids, or send a message to yourself.
 
 
+As we are using messaging queue , it will not cause a bottleneck, when ever the load increase we can increase he application server which will in increase the producer and cosumer of queue by itself.
+Only thing which is not implemented to run it on multiple server is Hazel Cast.
+Comment Note is Added in the code where HazelCast is Needed.
+
+
 
 
